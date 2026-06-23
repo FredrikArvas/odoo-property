@@ -24,7 +24,7 @@ class PropertyProperty(models.Model):
     property_status = fields.Selection([('no_building', 'No Building'), ('has_building', 'Has Building')], default='has_building')
     tag_ids = fields.Many2many("property.tag", string="Property Tags", help="Tags for the property")
     size = fields.Char(string="Property Size")
-    stakeholder_ids = fields.One2many('property.stakeholder', 'property_id', string="Stakeholders", auto_join=True)
+    stakeholder_ids = fields.One2many('property.stakeholder', 'property_id', string="Stakeholders")
     state = fields.Selection([('new', 'New'), ('ok', 'OK'), ('archived', 'Archived')], string="State", default='new')
     state_id = fields.Many2one("res.country.state", string='State', ondelete='restrict',domain="[('country_id', '=?', country_id)]")
     street = fields.Char()
