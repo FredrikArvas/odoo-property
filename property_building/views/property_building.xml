@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="property_property_form_view" model="ir.ui.view">
+    <field name="name">property.property.form.view</field>
+    <field name="model">property.property</field>
+    <field name="inherit_id" ref="property_mgmt.property_property_form_view"/>
+    <field name="arch" type="xml">
+      <field name="size" position="after">
+        <field name="property_state_id"/>
+        <field name="district"/>
+        <field name="object_id"/>
+        <field name="area_type"/>
+      </field>
+      <field name="size" position="replace">
+        <label for="size" string="Area"/>
+        <div class="address_format">
+          <field name="size" style="width: 60%"/>
+          <field name="size_uom" style="width: 40%"/>
+        </div>
+      </field>
+      <notebook position="inside">
+        <page invisible="area_type != 'office'" id="office" string="Office">
+          <group>
+            <field name="access_codes"/>
+            <field name="bathrooms"/>
+            <field name="charging_posts"/>
+            <field name="employees"/>
+            <field name="floor"/>
+            <field name="garage_spaces"/>
+            <field name="kitchens"/>
+            <field name="parking_spaces"/>
+            <field name="workplaces"/>
+          </group>
+        </page>
+        <page invisible="area_type not in ['apartment','residential']" id="appartment" string="Apartment/residential">
+          <group>
+            <field name="price"/>
+            <field name="currency_id" invisible="1"/>
+            <field name="access_codes"/>
+            <field name="bathrooms"/>
+            <field name="charging_posts"/>
+            <field name="floor"/>
+            <field name="garage_spaces"/>
+            <field name="kitchens"/>
+            <field name="parking_spaces"/>
+            <field name="rooms"/>
+          </group>
+        </page>
+        <page invisible="area_type not in ['commercial','industry','public']" id="public" string="Property info">
+          <group>
+            <field name="price"/>
+            <field name="currency_id" invisible="1"/>
+            <field name="floor"/>
+            <field name="rooms"/>
+            <field name="bathrooms"/>
+            <field name="kitchens"/>
+            <field name="access_codes"/>
+            <field name="parking_spaces"/>
+            <field name="garage_spaces"/>
+            <field name="charging_posts"/>
+          </group>
+        </page>
+        <page invisible="area_type not in ['garage','parking']" id="garage" string="Garage/Parking">
+          <group>
+            <field name="price"/>
+            <field name="currency_id" invisible="1"/>
+            <field name="access_codes"/>
+            <field name="parking_spaces"/>
+            <field name="garage_spaces"/>
+            <field name="charging_posts"/>
+          </group>
+        </page>
+        <page invisible="area_type not in ['storage']" id="storage" string="Storage">
+          <group>
+            <field name="price"/>
+            <field name="currency_id" invisible="1"/>
+            <field name="access_codes"/>
+            <field name="parking_spaces"/>
+            <field name="garage_spaces"/>
+            <field name="charging_posts"/>
+          </group>
+        </page>
+      </notebook>
+    </field>
+  </record>
+</odoo>
