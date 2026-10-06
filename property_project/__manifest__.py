@@ -21,7 +21,7 @@
 
 {
     'name': 'Property Project',
-    'version': '19.0.0.0.0',
+    'version': '1.0',
     'summary': 'This module is used to maintain properties projects.',
     'category': 'Property',
     'description': """

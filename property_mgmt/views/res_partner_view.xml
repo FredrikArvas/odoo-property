@@ -6,17 +6,14 @@
             <field name="inherit_id" ref="base.view_partner_form"/>
             <field name="arch" type="xml">
                 <xpath expr="//page[last()]" position="after">
-                    <page name="partner_properties" string="Properties">
-                        <field name="property_stakeholder_ids">
+                    <page name="partner_properties" string="Fastigheter">
+                        <field name="property_stakeholder_ids"
+                               context="{'default_partner_id': id}">
                             <list editable="bottom">
-                                <field name="partner_id"/>
-                                <field name="partner_status"/>
-                                <field name="property_state"/>
-<!-- 
-                               <field name="owner_numerator" invisible="1"/>
-                                <field name="owner_denominator" invisible="1"/>
---> 
-                               <field name="percentage"/>
+                                <field name="property_id" string="Fastighet"/>
+                                <field name="partner_status" string="Roll"/>
+                                <field name="property_state" string="Status"/>
+                                <field name="percentage" string="Andel (%)"/>
                             </list>
                         </field>
                     </page>

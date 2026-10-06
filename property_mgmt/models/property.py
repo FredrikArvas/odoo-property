@@ -9,7 +9,7 @@ class PropertyProperty(models.Model):
         'mail.activity.mixin',
     ]
     _description = "Property"
-    
+
     acquired_date = fields.Date(string="Acquired Date")
     city = fields.Char()
     code = fields.Char(string="Property Code")
@@ -30,7 +30,7 @@ class PropertyProperty(models.Model):
     street = fields.Char()
     street2 = fields.Char()
     zip = fields.Char(change_default=True)
-    
+
     def approved_property(self):
         self.write({
             'state': 'ok'
@@ -50,6 +50,8 @@ class PropertyStakeHolder(models.Model):
                                        ('agent', 'Agent'),
                                        ('tenant', 'Tenant'),
                                        ('property_manager', 'Property Manager'),
+                                       ('slakt', 'Släkt'),
+                                       ('intressent', 'Intressent'),
                                        ], string="Status", default='legal_owner')
 
     property_id = fields.Many2one('property.property', string="Property", index=True, required=True, ondelete='cascade')
