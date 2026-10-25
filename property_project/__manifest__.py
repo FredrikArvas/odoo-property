@@ -28,7 +28,7 @@
         This module is used to maintain properties projects.
     """,
     'author': 'Vertel AB',
-    'website': 'https://vertel.se/apps/odoo-property/property_project',
+    'website': 'https://github.com/FredrikArvas/odoo-property/tree/19.0/property_project',
     'images': ['static/description/banner.png'],  # 560x280 px.
     'license': 'AGPL-3',
     'contributor': '',

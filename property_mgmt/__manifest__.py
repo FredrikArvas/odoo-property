@@ -43,7 +43,7 @@
     """,
     #'sequence': '1',
     'author': 'Vertel AB',
-    'website': 'https://vertel.se/apps/odoo-property/property_mgmt',
+    'website': 'https://github.com/FredrikArvas/odoo-property/tree/19.0/property_mgmt',
     'images': ['static/description/banner.png'], # 560x280 px.
     'license': 'AGPL-3',
     'contributor': '',
