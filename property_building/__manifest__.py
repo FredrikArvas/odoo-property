@@ -3,6 +3,9 @@
 #
 #    Odoo SA, Open Source Management Solution, third party addon
 #    Copyright (C) 2022- Vertel AB (<https://vertel.se>).
+#    Copyright (C) 2026 Arvas International AB.
+#    Modified by Arvas International AB, June-October 2026: ported to Odoo 19.0.
+#    See README.md. Original: https://github.com/vertelab/odoo-property
 #
 #    This program is free software: you can redistribute it and/or modify
 #    it under the terms of the GNU Affero General Public License as
@@ -37,8 +40,8 @@
     'images': ['static/description/banner.png'], # 560x280 px.
     'license': 'AGPL-3',
     'contributor': '',
-    'maintainer': 'Vertel AB',
-    'repository': 'https://github.com/vertelab/odoo-property',
+    'maintainer': 'Arvas International AB',
+    'repository': 'https://github.com/FredrikArvas/odoo-property',
     # Any module necessary for this one to work correctly
 
     "application": False,

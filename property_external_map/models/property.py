@@ -1,3 +1,9 @@
+# Copyright 2015-2016 Akretion (Alexis de Lattre <alexis.delattre@akretion.com>)
+# Copyright 2016 Pedro M. Baeza <pedro.baeza@tecnativa.com>
+# Copyright 2022- Vertel AB (<https://vertel.se>)
+# Copyright 2026 Arvas International AB (modified June 2026)
+# License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
+# Parts derived from OCA/partner-contact, module partner_external_map.
 import logging
 
 from odoo import _, api, models, fields

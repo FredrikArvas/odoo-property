@@ -3,6 +3,9 @@
 #
 #    Odoo SA, Open Source Management Solution, third party addon
 #    Copyright (C) 2022- Vertel AB (<https://vertel.se>).
+#    Copyright (C) 2026 Arvas International AB.
+#    Modified by Arvas International AB, June-October 2026: ported to Odoo 19.0.
+#    See README.md. Original: https://github.com/vertelab/odoo-property
 #
 #    This program is free software: you can redistribute it and/or modify
 #    it under the terms of the GNU Affero General Public License as
@@ -33,7 +36,7 @@
       - a map smart button that shows when the city of a property is known.\n
       - a map smart button that redirects user to google map based on the city or latitude and longitude.\n
       - a button to get the latitude and longitude of the property's address .\n
-	  This module is maintained from: https://github.com/vertelab/odoo-property
+	  This module is maintained from: https://github.com/FredrikArvas/odoo-property
 		\n
 	  v14.0.1.1.0 Added translation.\n
 	  v14.0.1.2.0 Added link to repo in manifest.\n
@@ -50,8 +53,8 @@
     'images': ['static/description/banner.png'], # 560x280 px.
     'license': 'AGPL-3',
     'contributor': '',
-    'maintainer': 'Vertel AB',
-    'repository': 'https://github.com/vertelab/odoo-property',
+    'maintainer': 'Arvas International AB',
+    'repository': 'https://github.com/FredrikArvas/odoo-property',
     # Any module necessary for this one to work correctly
 
     'depends': ['property_mgmt', 'base_geolocalize'],
